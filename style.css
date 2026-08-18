@@ -1,0 +1,237 @@
+div.stApp {
+    background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), url("https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?q=80&w=2070&auto=format&fit=crop");
+    background-size: cover;
+    background-attachment: fixed;
+}
+div[data-testid="stImage"] > img {
+    border-radius: 12px;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    cursor: pointer;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+    
+div[data-testid="stImage"] > img:hover {
+    transform: scale(1.1) translateY(-10px);
+    box-shadow: 0 20px 40px rgba(229, 9, 20, 0.5); /* Cinema Red Glow */
+    border: 2px solid #E50914;
+}
+
+.main-header {
+        display:inline-flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 0px;
+        background-color: transparent;
+        margin-bottom: 30px;
+}
+.logo {
+        color: #E50914; /* Netflix Red */
+        font-size: 35px;
+        font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        font-weight: bold;
+        text-decoration: none;
+}
+.nav-links a {
+        color: white;
+        margin-left: 20px;
+        text-decoration: none;
+        font-weight: 400;
+        font-size: 14px;
+}
+.nav-links a:hover {
+        color: #dc3737;
+}
+
+.overview-card {
+        background: rgba(129, 58, 80, 0.07);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border-radius: 20px;
+        padding: 25px;
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        margin-top: 20px;
+        animation: fadeIn 1.2s ease-in-out;
+}
+h1, h2, h3 {
+        color: #e4e0e1 !important; /* Netflix Red */
+        font-family: 'Montserrat', sans-serif;
+        text-transform: uppercase;
+        font-size: small;
+        letter-spacing: 2px;
+}
+    
+.movie-title {
+        color: white;
+        font-size: 2.5rem;
+        font-weight: 800;
+        margin-bottom: 10px;
+        text-shadow: 2px 2px 10px rgba(0,0,0,0.8);
+    }
+
+    /* 5. Fade-in Animation for smooth loading */
+@keyframes fadeIn {
+        0% { opacity: 0; transform: translateY(20px); }
+        100% { opacity: 1; transform: translateY(0); }
+    }
+
+    /* 6. Customizing the Select Box */
+.stSelectbox label {
+        color: #E50914 !important;
+        font-weight: bold;
+}
+.overview-card {
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(10px);
+        padding: 20px;
+        border-radius: 15px;
+        border-left: 5px solid #E50914; /* Red accent bar on the left */
+        margin-top: 10px;
+}
+
+div[data-testid="column"]:nth-child(2) {
+        animation: slideInRight 0.8s ease-out;
+}
+
+@keyframes slideInRight {
+        from { opacity: 0; transform: translateX(30px); }
+        to { opacity: 1; transform: translateX(0); }
+}
+.block-container {
+        max-width: 95% !important;
+        padding-top: 2rem !important;
+        padding-right: 1rem !important;
+        padding-left: 1rem !important;
+        padding-bottom: 2rem !important;
+}    
+[data-testid="column"] {
+        width: 100% !important;
+}
+div[data-testid="stSelectbox"] {
+        width: 50% !important; /* Adjust this percentage to your liking */
+        margin-bottom: 20px;
+}
+div[data-testid="stSelectbox"] {
+        width: 600px !important; 
+        margin-left:8px;         
+}
+
+.footer {
+        position: relative;
+        left: 0;
+        bottom: 0;
+        width: 100%;
+        background-color: rgba(0, 0, 0, 0.9);
+        color: #757575; /* Classic Netflix footer grey */
+        text-align: center;
+        padding: 50px 0;
+        margin-top: 100px;
+        border-top: 8px solid #333; /* Dark divider line */
+}
+
+.footer-content {
+        max-width: 1000px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr); /* 4 columns */
+        gap: 20px;
+        text-align: left;
+        font-size: 13px;
+        padding: 0 20px;
+}
+
+.footer a {
+        color: #757575;
+        text-decoration: none;
+}
+
+.footer a:hover {
+        text-decoration: underline;
+}
+
+.social-icons {
+        font-size: 24px;
+        margin-bottom: 20px;
+}
+
+.made-in {
+        margin-top: 30px;
+        color: #E50914;
+        font-weight: bold;
+}
+
+.stTabs [data-baseweb="tab-list"] {
+        gap: 20px;
+        justify-content: center;
+}
+    
+.stTabs [data-baseweb="tab"] {
+        height: 50px;
+        white-space: pre-wrap;
+        background-color: transparent;
+        border-radius: 4px 4px 0px 0px;
+        gap: 1px;
+        font-weight: bold;
+        color: white;
+}
+
+    /* Style the text inputs */
+.stTextInput>div>div>input {
+        background-color: #333 !important;
+        color: white !important;
+        border: none !important;
+}
+
+.trending-container {
+        display: flex;
+        overflow-x: auto;
+        padding: 10px 0;
+        gap: 15px;
+}
+.trending-container::-webkit-scrollbar {
+        display: none; /* Hide scrollbar for a clean look */
+}
+.movie-card:hover {
+        transform: scale(1.05);
+        transition: 0.3s;
+        cursor: pointer;
+}
+.reason-card {
+        background: linear-gradient(135deg, #192233 0%, #111827 100%);
+        padding: 25px;
+        border-radius: 12px;
+        height: 220px;
+        border: 1px solid #333;
+        transition: transform 0.3s ease;
+}
+.reason-card:hover {
+        transform: translateY(-5px);
+        border-color: #E50914;
+}
+.reason-title {
+        color: white;
+        font-size: 20px;
+        font-weight: bold;
+        margin-top: 15px;
+        margin-bottom: 10px;
+}
+.reason-text {
+        color: #b3b3b3;
+        font-size: 14px;
+        line-height: 1.5;
+}
+.reason-icon {
+        color: #E50914;
+}
+div[data-baseweb="select"] {
+            width: 100%;
+            margin: 0 auto;
+}
+        
+        /* Optional: Makes the search bar taller and more modern */
+div[data-baseweb="select"] > div {
+            height: 40px;
+            width: 1000px;
+            font-size: 20px;
+            border-radius: 30px;
+            background-color: none;
+}
